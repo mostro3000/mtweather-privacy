@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidad – MT Weather</title>
+  <style>
+    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.6; }
+    h1 { color: #1a1a1a; }
+    h2 { color: #444; margin-top: 2em; }
+    code { background: #f4f4f4; padding: 1px 5px; border-radius: 3px; }
+    .box { background: #f0f6ff; border-left: 4px solid #2f6fd0; padding: 12px 18px; margin: 1.5em 0; }
+    hr { margin: 3.5em 0; border: 0; border-top: 1px solid #ddd; }
+  </style>
+</head>
+<body>
+
+  <h1>Política de Privacidad – MT Weather</h1>
+  <p><em>Última actualización: 8 de agosto de 2026</em></p>
+
+  <p>MT Weather es una esfera de reloj (<em>watch face</em>) para Wear OS,
+  identificada como <code>ar.com.mt0.wearmtweather</code>. Muestra la hora, la
+  fecha y datos que provee el propio reloj, y cambia su fondo según el clima.</p>
+
+  <div class="box">
+    <strong>MT Weather no recopila, almacena ni transmite ningún dato
+    personal.</strong> No se conecta a internet, no incluye analítica ni
+    publicidad, y no declara ningún permiso del sistema.
+  </div>
+
+  <h2>Por qué la aplicación no puede recopilar datos</h2>
+  <p>MT Weather está construida con <strong>Watch Face Format</strong>, el
+  formato declarativo de Google para esferas de reloj. Una aplicación de este
+  tipo <strong>no contiene código ejecutable</strong>: el paquete instalado está
+  formado únicamente por archivos de recursos —un documento XML que describe la
+  disposición de los elementos, y las imágenes que los dibujan—. Su manifiesto
+  declara obligatoriamente <code>android:hasCode="false"</code>.</p>
+
+  <p>Es el sistema operativo Wear OS el que lee esa descripción y dibuja la
+  esfera. La aplicación no ejecuta procesos, no abre conexiones de red y no tiene
+  forma técnica de acceder a datos, almacenarlos ni enviarlos a ningún lado.</p>
+
+  <p>Cualquier persona puede verificarlo: al inspeccionar el paquete instalado no
+  existe ningún archivo <code>classes.dex</code>, que es donde Android guarda el
+  código de una aplicación.</p>
+
+  <h2>Sobre la información que se ve en pantalla</h2>
+  <p>La esfera muestra la hora, la fecha, el nivel de batería, el recuento de
+  pasos, la frecuencia cardíaca, la temperatura y el estado del clima. Conviene
+  ser preciso sobre qué significa eso:</p>
+
+  <ul>
+    <li><strong>Esos datos no los obtiene ni los procesa MT Weather.</strong> Los
+    proporciona Wear OS al motor de renderizado del sistema, que es quien los
+    dibuja en la pantalla del reloj.</li>
+    <li><strong>No se almacenan.</strong> Se muestran en el instante y se
+    descartan. La aplicación no guarda historial de ningún tipo.</li>
+    <li><strong>No salen del reloj</strong> por acción de esta aplicación.</li>
+    <li><strong>Ubicación:</strong> los datos meteorológicos que utiliza el
+    sistema dependen de que el reloj conozca su ubicación aproximada, que obtiene
+    del teléfono vinculado o de las redes cercanas. <strong>MT Weather no accede
+    a la ubicación</strong>, no la solicita y no la recibe: únicamente muestra el
+    resultado —lluvia, nieve, temperatura— que el sistema ya calculó. Si no hay
+    datos meteorológicos disponibles, la esfera se ve igual, sin los efectos.</li>
+  </ul>
+
+  <h2>Complicaciones configurables</h2>
+  <p>MT Weather incluye una <em>complicación</em>: un recuadro cuyo contenido
+  elige la persona usuaria desde el editor del reloj (por ejemplo calorías,
+  distancia o el próximo evento de la agenda).</p>
+  <p>Esos datos los aporta la aplicación proveedora que se haya seleccionado, a
+  través del sistema operativo. MT Weather sólo indica en qué lugar de la
+  pantalla debe dibujarse el resultado; no accede al proveedor ni a su
+  información. El tratamiento de esos datos se rige por la política de privacidad
+  de la aplicación proveedora elegida.</p>
+
+  <h2>Permisos del sistema</h2>
+  <p><strong>Ninguno.</strong> El manifiesto de la aplicación no declara ningún
+  elemento <code>&lt;uses-permission&gt;</code>.</p>
+
+  <h2>Servicios de terceros</h2>
+  <p><strong>Ninguno.</strong> MT Weather no integra analítica, publicidad,
+  informes de fallos ni ningún kit de desarrollo de terceros. No muestra anuncios
+  y no vende datos personales, porque no dispone de ninguno.</p>
+
+  <p>La distribución se realiza a través de Google Play. Google recopila sus
+  propias estadísticas de instalación conforme a su
+  <a href="https://policies.google.com/privacy">Política de Privacidad</a>, con
+  independencia de esta aplicación.</p>
+
+  <h2>Menores de edad</h2>
+  <p>La aplicación no está dirigida específicamente a menores y, al no recopilar
+  dato alguno, no trata información de ninguna persona, sea cual sea su edad.</p>
+
+  <h2>Eliminación de datos</h2>
+  <p>No existen datos que eliminar. Al desinstalar la aplicación, Android retira
+  sus archivos de recursos del dispositivo.</p>
+
+  <h2>Cambios en esta política</h2>
+  <p>Si en el futuro la aplicación pasara a tratar algún dato, esta política se
+  actualizaría antes de publicar esa versión, indicando la nueva fecha en la
+  parte superior.</p>
+
+  <h2>Contacto</h2>
+  <p>Consultas sobre privacidad: <a href="mailto:tagliaferromauricio@gmail.com">tagliaferromauricio@gmail.com</a></p>
+
+  <hr>
+
+  <h1>Privacy Policy – MT Weather</h1>
+  <p><em>Last updated: 8 August 2026</em></p>
+
+  <p>MT Weather is a Wear OS watch face, identified as
+  <code>ar.com.mt0.wearmtweather</code>. It shows the time, the date and data
+  provided by the watch itself, and changes its background according to the
+  weather.</p>
+
+  <div class="box">
+    <strong>MT Weather collects, stores and transmits no personal data
+    whatsoever.</strong> It does not connect to the internet, contains no
+    analytics or advertising, and declares no system permissions.
+  </div>
+
+  <h2>Why the app cannot collect data</h2>
+  <p>MT Weather is built with <strong>Watch Face Format</strong>, Google's
+  declarative format for watch faces. An application of this kind
+  <strong>contains no executable code</strong>: the installed package consists
+  solely of resource files — an XML document describing the layout of the
+  elements, and the images that draw them. Its manifest is required to declare
+  <code>android:hasCode="false"</code>.</p>
+
+  <p>It is the Wear OS operating system that reads that description and draws the
+  watch face. The application runs no processes, opens no network connections and
+  has no technical means of accessing, storing or sending data anywhere.</p>
+
+  <p>Anyone can verify this: inspecting the installed package reveals no
+  <code>classes.dex</code> file, which is where Android stores an application's
+  code.</p>
+
+  <h2>About the information shown on screen</h2>
+  <p>The watch face displays the time, date, battery level, step count, heart
+  rate, temperature and weather condition. To be precise about what that means:</p>
+
+  <ul>
+    <li><strong>MT Weather neither obtains nor processes that data.</strong> Wear
+    OS supplies it to the system's rendering engine, which is what draws it on
+    the watch screen.</li>
+    <li><strong>It is not stored.</strong> It is displayed at that moment and
+    discarded. The application keeps no history of any kind.</li>
+    <li><strong>It does not leave the watch</strong> through any action of this
+    application.</li>
+    <li><strong>Location:</strong> the weather data used by the system depends on
+    the watch knowing its approximate location, which it obtains from the paired
+    phone or from nearby networks. <strong>MT Weather does not access
+    location</strong>, does not request it and does not receive it: it merely
+    displays the result — rain, snow, temperature — that the system already
+    determined. If no weather data is available, the watch face looks the same,
+    without the effects.</li>
+  </ul>
+
+  <h2>Configurable complications</h2>
+  <p>MT Weather includes one <em>complication</em>: a slot whose content the user
+  chooses from the watch editor (for example calories, distance or the next
+  calendar event).</p>
+  <p>That data is supplied by whichever provider application has been selected,
+  through the operating system. MT Weather only states where on the screen the
+  result should be drawn; it does not access the provider or its information.
+  Handling of that data is governed by the privacy policy of the chosen provider
+  application.</p>
+
+  <h2>System permissions</h2>
+  <p><strong>None.</strong> The application manifest declares no
+  <code>&lt;uses-permission&gt;</code> element.</p>
+
+  <h2>Third-party services</h2>
+  <p><strong>None.</strong> MT Weather integrates no analytics, advertising,
+  crash reporting or third-party SDK of any kind. It shows no ads and sells no
+  personal data, because it holds none.</p>
+
+  <p>Distribution takes place through Google Play. Google collects its own
+  installation statistics under its
+  <a href="https://policies.google.com/privacy">Privacy Policy</a>,
+  independently of this application.</p>
+
+  <h2>Children</h2>
+  <p>The application is not specifically directed at children and, collecting no
+  data at all, processes no information about any person, of any age.</p>
+
+  <h2>Data deletion</h2>
+  <p>There is no data to delete. Uninstalling the application removes its
+  resource files from the device.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>Should the application ever begin handling any data, this policy would be
+  updated before that version is published, with the new date shown at the
+  top.</p>
+
+  <h2>Contact</h2>
+  <p>Privacy enquiries: <a href="mailto:tagliaferromauricio@gmail.com">tagliaferromauricio@gmail.com</a></p>
+
+</body>
+</html>
